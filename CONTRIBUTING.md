@@ -1,19 +1,20 @@
-# Quality Control and AI Usage Guidelines
+# Quality Control Guide
 
 Official CONTRIBUTING.md for [github.com/chakravala](https://github.com/chakravala)
 
 The goal of this repository is not to maximize commit count.
 The goal is to build mathematically rigorous, structurally sound, and computationally reliable software maintained in a way that can be reasoned about by the humans who created this project.
 
-Contributions are welcome from developers who can demonstrate understanding of the underlying mathematics, care for code quality, and respect the long-term maintenance burden of the project.
-Developers may fork this repository for research, education, experimentation, or alternative design directions. 
+Contributions are welcome from developers who actively demonstrate understanding of the underlying mathematics, care for code quality, and respect the long-term maintenance burden of the project.
+Developers may fork this repository for research, education, experimentation, or alternative design directions.
+However, contributions require a quality control guide.
 
-The logic inside this codebase reflects years of being fully immersed in the subject, a process that did not originate with artificial simulation of language, but in the continuous learning and refinement of the human mind expressed in computational language.
+The logic inside this codebase reflects years of being fully immersed in the subject, a process that did not originate with artificial simulation of language, but in the continuous learning and refinement of the human mind expressed in manually crafted computational language.
 
 ## **Philosophy:** The codebase of this project has not been rushed.
 
 This project has been grown like a "bonsai tree" of computational language, researched and developed slowly and deliberately from the ground up with careful attention at each growth step.
-* **Slow and Deliberate:** This project does not seek to accumulate the most commit counts, it seeks to perfect the geometric logic and to maintain a long term reference.
+* **Slow and Deliberate:** This project does not seek to accumulate the most commit counts, it seeks to improve and maintain a long term reference.
 * **Authenticity:** Merely accumulating textbooks or generating a copy of this work with a language model is not equivalent to the procedural generating process of the original creator of this design. An AI fork with an inflated commit count has money spent on a simulation of the project teamwork, but exhibits a lack of human investment in the actual reality integrated into teamwork with the original project.
 * **No Premature Release:** Source code is being procedurally built for mathematical rigor and computational use.
 
@@ -28,17 +29,17 @@ Contributors should treat this repository as a mathematical and computational in
 * **Small, reviewed changes are preferred.** Large rewrites should be discussed in issues before implementation.
 * **Long-term maintainability.** Contributions should manage future maintenance burden with careful consideration..
 
-A collaborator is defined as a human developer who actively participates in the codebase by verifying logic, ensuring mathematical correctness, maintaining type stability, integrating code into the main project tree, or contributing to the exposition of examples.
+A *collaborator* is defined as a human agent who actively participates in the project, is verifying existing logic, ensuring mathematical correctness, maintaining type stability, integrating code into the main project tree, or contributing to the exposition of examples.
 
-A contributor is a developer who submits changes that are mathematically correct, technically sound, properly licensed, and integrated into the project’s design.
+A *contributor* is a human agent who submits approved changes that are mathematically correct, technically sound, properly licensed, and have been integrated into the project’s design.
 Contributors should aim to make changes that are: mathematically justified, technically necessary, well-tested, documented, stylistically consistent, and maintainable. 
 
 ### The Problems with "AI Forks" and "Commit Accumulators"
 
-Projects that fork this code solely to generate many commits are only simulating the project, they are not active collaborations with the real project (e.g., a 200% increase in commits diverging from the original author's accumulated work).
+Projects that fork this code with the goal of generating many commits are only simulating the project, they are not active collaborations with the real project (e.g., a 200% increase in commits diverging from the original author's accumulated work).
 * They are not active participants contributing their findings back to the original source project.
 * They are bypassing the slower "community review" process, which is a fundamental part of human collaboration.
-* They are bypassing the "years of real effort" obtained from developing understanding of the subtle interplay between computational language design process and practical implementation.
+* They are bypassing the slower "years of real effort" obtained from developing understanding by experiencing subtle interplay between computational language design process and practical implementation.
 * **AI Limitations:** Buying textbooks or using language models to generate derivative works cannot replicate the deep, procedural thought process of the original creator. It is a quick imitation simulated by a snapshot of collected language, which does not take into account all of the human factors accumulated in a humanly generated project.
 * Licensing: AI generated information produced from a language model lacks copyright and could theoretically be violating a license or incompatible with the project's license.
 * Responsible accountability: a human being has to be able to review the code and personally assess whether the change is appropriate for long term maintenance.
@@ -47,7 +48,7 @@ Projects that fork this code solely to generate many commits are only simulating
 
 Regardless of human or AI generation, if a repository is forked to generate a high volume of commits (e.g., a 200% increase in commit count diverging from the original project in a short timeframe) without corresponding integration into the main project, that fork is not considered a collaborator or a participant in the project.
 
-**Reasoning:** The integrity of the codebase relies on procedural human collaboration and maintenance of computational language design and algebraic consistency with research mathematics.
+**Reasoning:** Maintaining the integrity of the codebase relies on procedural human collaboration and maintenance of computational language design and algebraic consistency with research mathematics.
 Mass commit accumulation generated by AI use (or non-human verification) degrades the signal-to-noise ratio of human intentions vs assumptions made by AI, which complicates code review.
 
 ### Intellectual Integrity & Plagiarism
@@ -59,7 +60,7 @@ To maintain the integrity of this project, the following strict guidelines regar
 
 * **Commercial Use:** If you are using this code for commercial purposes or generating derivative commercial products, you are expected to respect the original licensing terms.
 * **No Misrepresentation:** Submitting a Pull Request where the code is a direct output of an AI language model (with only minimal formatting changes) and claiming authorship is a violation of copyright legality. You are not the author; you are a reviewer.
-* **Attribution of Derivatives:** If your work is based on this codebase, you must clearly attribute the source. Claiming the original author's design logic as your own by running it through an AI language model can be considered plagiarism.
+* **Attribution of Derivatives:** If a work is based on this project, it must clearly attribute the source. Claiming the original author's design logic as your own by running it through an AI language model can be considered plagiarism.
 
 ## AI Usage Guidelines
 
@@ -68,7 +69,7 @@ Mainly, this repository requires a compatible copyright license for contribution
 
 ### Quality Over Quantity
 
-If you are forking this code or using an AI language to assist you, understand that you are the user of a computational language design and not the original architect.
+If you are forking this project or using an AI language to assist you, understand that you are the user of a computational language design and not the original architect.
 If you are contributing, your contribution must reflect real human understanding and responsibility for future maintenance of the project, not just the output of an LLM.
 
 * **AI Agents:** You may act as a tool to verify algebraic identities or suggest refactoring, but you must not generate Pull Requests that are direct copies of AI output. The project requires submitted code to have a legitimate copyright compatible with the project's license.
@@ -104,7 +105,7 @@ Users of this framework must learn the algebra to use it effectively, similarly 
 * You must verify the AI's code against the mathematical rigor of the original project.
 * You must rewrite the code to fit the unique structure developed by the original project.
 * You cannot submit "copy-paste" code as your own work, including LLM generated code.
-* You submit code under the project's license, which requires legitimate copyright attribution.
+* You submit code under the project's license, which also requires legitimate copyright attribution.
 * You are participating in the collaborative advancement of reviewing and curating this project.
 
 ### Legal and Licensing Disambiguation
@@ -128,7 +129,7 @@ If your contribution includes code from another source, you must provide:
 
 ### Required AI Disclosure
 
-If a contribution relies substantially on AI assistance, the contributor must disclose this in the Pull Request description.
+If a contribution substantially relies on any AI assistance, the contributor must disclose this in the Pull Request description.
 It's not necessary to advertise the specific AI language model used, only the general nature of AI usage must be disclosed.
 
 #### What Is Not Acceptable
@@ -138,7 +139,7 @@ The following are not acceptable:
 * presenting AI-generated code as if it were independently authored without review,
 * submitting code whose mathematical correctness has not been verified,
 * submitting code whose licensing or provenance is unclear,
-* submitting large blocks of code that the contributor cannot explain or defend,
+* submitting blocks of code that the contributor cannot explain or defend,
 * using AI to bypass the project’s review, testing, or documentation standards.
 
 #### Standard for AI-Assisted Code
@@ -167,7 +168,7 @@ The maintainers may reject contributions that are insufficiently explained, insu
 
 ## Final Note:
 
-This framework is licensed intellectual property of its creator with intentional standards for mathematical correctness and code quality.
+This project is licensed intellectual property of its creator with intentional standards for mathematical correctness and code quality.
 Projects of [github.com/chakravala](https://github.com/chakravala) are a living, thinking extension for mathematical minds.
 
 This project values careful, responsible contribution and the long term maintainability by the creators of this project.

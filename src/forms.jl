@@ -7,7 +7,7 @@ export sylvester, characteristic, eigen, eigvecs, eigvals, eigpolys, eigprods, e
 export eigvalsreal, eigvalscomplex, eigvecsreal, eigvecscomplex, eigenreal, eigencomplex
 export discriminant, disc, discriminantreal, discreal, discriminantcomplex, disccomplex
 export MetricTensor, metrictensor, metricextensor, InducedMetric
-export vandermondereal, vandermondecomplex, gradedoperator
+export vandermondereal, vandermondecomplex, gradedoperator, multivectoroperator
 export @TensorOperator, @Endomorphism, @Outermorphism, @SpectralOperator
 import LinearAlgebra: eigvals, eigvecs, eigen, diag
 
@@ -1210,8 +1210,8 @@ function operator(fun,V,::Val{G}=Val(1)) where G
     TensorOperator(Chain{V,G}(fun.(Chain.(chainbasis(V,G)))))
 end
 operator(fun,V,G::Int) = operator(fun,V,Val(G))
-#gradedoperator(fun,V) = outermorphism(operator(fun,V))
-gradedoperator(fun,V) = TensorOperator(Multivector{V}(fun.(Multivector.(Λ(V).b))))
+gradedoperator(fun,V) = outermorphism(operator(fun,V))
+multivectoroperator(fun,V) = TensorOperator(Multivector{V}(fun.(Multivector.(Λ(V).b))))
 
 @pure odddyad(V) = AntiSpinor.(oddbasis(V))
 @pure oddbasis(V) = evenbasis(V,false)

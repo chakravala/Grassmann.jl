@@ -311,7 +311,8 @@ export scalarfield, vectorfield, pointfield, chainfield, rectanglefield # rectan
 function pointfield end; const vectorfield = pointfield # deprecate ?
 function pointpair end; function ptype end
 
-chainfield(t,V=Manifold(t),W=V) = p->V(vector(↓(↑((V∪Manifold(t))(p))⊘t)))
+chainfield(t,V=Manifold(t)) = p->V(vector(↓(↑((V∪Manifold(t))(p))⊘t)))
+chainfield(t,V,W) = p->V(vector(↓(↑((V∪Manifold(t))(Chain{W}(p)))⊘t)))
 function scalarfield(t,ϕ::T) where T<:AbstractVector
     M = Manifold(t)
     V = Manifold(M)
