@@ -2,10 +2,11 @@
 <html lang="en">
 <head>
   <meta name="generator" content=
-  "HTML Tidy for HTML5 for Linux version 5.7.45">
+  "HTML Tidy for HTML5 for Linux version 5.8.0">
   <meta charset="UTF-8">
   <meta name="viewport" content=
   "width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
   <title>Dyadic tensor product ⊗ · Grassmann.jl</title>
   <meta name="title" content=
   "Dyadic tensor product ⊗ · Grassmann.jl">
@@ -25,7 +26,7 @@
   "https://cdnjs.cloudflare.com/ajax/libs/lato-font/3.0.0/css/lato-font.min.css"
   rel="stylesheet" type="text/css">
   <link href=
-  "https://cdnjs.cloudflare.com/ajax/libs/juliamono/0.050/juliamono.min.css"
+  "https://cdnjs.cloudflare.com/ajax/libs/juliamono/0.63.2/juliamono.min.css"
   rel="stylesheet" type="text/css">
   <link href=
   "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/fontawesome.min.css"
@@ -200,15 +201,15 @@ style=
 "display:block;">julia&gt; value(rand(Chain{V,1,Chain{V,1}}))</code><code class="nohighlight hljs ansi"
 style=
 "display:block;">5-element Values{5, Chain{⟨+-+++⟩, 1}} with indices SOneTo(5):
-    0.900976v₁ - 0.505538v₂ + 0.136412v₃ - 0.947351v₄ + 0.915032v₅
-   -0.725452v₁ - 0.396039v₂ - 0.0614923v₃ + 0.727888v₄ + 0.17069v₅
-    0.280791v₁ - 0.538148v₂ + 0.691175v₃ + 0.674422v₄ - 0.229708v₅
- -0.968603v₁ + 0.350267v₂ - 0.0378942v₃ - 0.0555338v₄ - 0.152959v₅
-   0.490566v₁ + 0.258873v₂ - 0.941427v₃ + 0.0799999v₄ + 0.500301v₅</code><br><code class="language-julia-repl hljs"
+   0.878903v₁ + 0.454994v₂ + 0.884615v₃ + 0.411588v₄ - 0.328259v₅
+   0.215805v₁ - 0.916521v₂ + 0.913406v₃ - 0.465509v₄ - 0.565471v₅
+    0.012854v₁ - 0.429514v₂ + 0.97903v₃ + 0.598306v₄ + 0.690443v₅
+ -0.192293v₁ - 0.329864v₂ + 0.236484v₃ + 0.0203676v₄ - 0.668716v₅
+   -0.802795v₁ + 0.554159v₂ - 0.789817v₃ + 0.96662v₄ - 0.846461v₅</code><br><code class="language-julia-repl hljs"
 style=
 "display:block;">julia&gt; A = Chain{V,1}(rand(SMatrix{5,5}))</code><code class="nohighlight hljs ansi"
 style=
-"display:block;">(0.601421v₁+0.827305v₂+0.176708v₃+0.842044v₄+0.140523v₅)v₁ + (0.303968v₁+0.087637v₂+0.625296v₃+0.380808v₄+0.809813v₅)v₂ + (0.304479v₁+0.505124v₂+0.0968976v₃+0.191961v₄+0.213379v₅)v₃ + (0.104546v₁+0.192921v₂+0.0368856v₃+0.473781v₄+0.598994v₅)v₄ + (0.0896502v₁+0.591692v₂+0.574505v₃+0.827783v₄+0.289902v₅)v₅</code></pre>
+"display:block;">(0.897124v₁+0.273713v₂+0.780103v₃+0.358257v₄+0.983313v₅)v₁ + (0.770754v₁+0.377988v₂+0.351985v₃+0.871087v₄+0.975577v₅)v₂ + (0.587319v₁+0.192565v₂+0.39183v₃+0.261132v₄+0.16511v₅)v₃ + (0.426922v₁+0.742204v₂+0.840224v₃+0.0570533v₄+0.511339v₅)v₄ + (0.21699v₁+0.356202v₂+0.0990559v₃+0.795074v₄+0.223262v₅)v₅</code></pre>
         <p>Additionally, in Grassmann.jl we prefer the nested usage
         of pure <code>ChainBundle</code> parametric types for large
         re-usable global cell geometries, from which local dyadics
@@ -490,9 +491,9 @@ julia&gt; ans⋅ans
           <hr>
           <p>This document was generated with <a href=
           "https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a>
-          version 1.16.1 on <span class="colophon-date" title=
-          "Monday 19 January 2026 16:40">Monday 19 January
-          2026</span>. Using Julia version 1.12.1.</p>
+          version 1.20.0 on <span class="colophon-date" title=
+          "Tuesday 22 December 2026 09:58">Tuesday 22 December
+          2026</span>. Using Julia version 1.13.5.</p>
         </section>
         <footer class="modal-card-foot"></footer>
       </div>

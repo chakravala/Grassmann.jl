@@ -2,10 +2,11 @@
 <html lang="en">
 <head>
   <meta name="generator" content=
-  "HTML Tidy for HTML5 for Linux version 5.7.45">
+  "HTML Tidy for HTML5 for Linux version 5.8.0">
   <meta charset="UTF-8">
   <meta name="viewport" content=
   "width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
   <title>Algebra · Grassmann.jl</title>
   <meta name="title" content="Algebra · Grassmann.jl">
   <meta property="og:title" content="Algebra · Grassmann.jl">
@@ -22,7 +23,7 @@
   "https://cdnjs.cloudflare.com/ajax/libs/lato-font/3.0.0/css/lato-font.min.css"
   rel="stylesheet" type="text/css">
   <link href=
-  "https://cdnjs.cloudflare.com/ajax/libs/juliamono/0.050/juliamono.min.css"
+  "https://cdnjs.cloudflare.com/ajax/libs/juliamono/0.63.2/juliamono.min.css"
   rel="stylesheet" type="text/css">
   <link href=
   "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/fontawesome.min.css"
@@ -2060,7 +2061,8 @@ lines(V(2,3,4).(points(f)))</code></pre>
         <pre><code class="language-julia-repl hljs" style=
         "display:block;">julia&gt; [(χ(Δ(ω)),χ(Δ(∂(ω)))) for ω ∈ (Λ(ℝ5).v12,Λ(ℝ5).v123,Λ(ℝ5).v1234,Λ(ℝ5).v12345)]</code><code class="nohighlight hljs ansi"
 style=
-"display:block;">ERROR: MethodError: objects of type Laplacian are not callable
+"display:block;">ERROR: MethodError: objects of type Laplacian are not callable.
+In case you did not try calling it explicitly, check if a Laplacian has been passed as an argument to a method that expects a callable instead.
 The object of type `Laplacian` exists, but no method is defined for this combination of argument types when trying to treat it as a callable object.</code></pre>
         <p>These methods can be applied to any
         <code>Multivector</code> simplicial complex.</p>
@@ -2340,9 +2342,9 @@ julia&gt; P∧Q∧R
           <hr>
           <p>This document was generated with <a href=
           "https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a>
-          version 1.16.1 on <span class="colophon-date" title=
-          "Monday 19 January 2026 16:40">Monday 19 January
-          2026</span>. Using Julia version 1.12.1.</p>
+          version 1.20.0 on <span class="colophon-date" title=
+          "Tuesday 22 December 2026 09:58">Tuesday 22 December
+          2026</span>. Using Julia version 1.13.5.</p>
         </section>
         <footer class="modal-card-foot"></footer>
       </div>
